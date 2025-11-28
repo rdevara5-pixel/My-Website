@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Weekly Articles — Rajashree Devarajegowda</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700&family=Lato:wght@400;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    .week-grid{ display:grid; grid-template-columns: repeat(3, 1fr); gap:1rem; }
+    @media (max-width:980px){ .week-grid{ grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width:620px){ .week-grid{ grid-template-columns: 1fr; } }
+    .week-card{ padding:1rem; }
+    .week-card h3{ margin:.2rem 0 .6rem; }
+    .field{ margin:.4rem 0; }
+    .field strong{ display:inline-block; width:90px; }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><span class="logo-mark">RD</span><span class="logo-type">Rajashree</span></a>
+      <input id="nav-toggle" class="nav-toggle" type="checkbox" />
+      <label for="nav-toggle" class="hamburger"><span></span><span></span><span></span></label>
+      <nav class="nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="profile.html">Profile</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a class="active" href="ai-construction.html">AI in Construction</a></li>
+          <li><a class="nav-cta" href="connect.html">Connect</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <header class="section-head">
+        <nav class="crumbs">
+          <a class="btn--back" href="ai-construction.html"
+             onclick="if(history.length>1){history.back();return false;}">← Back</a>
+        </nav>
+        <h1 class="display">Weekly Articles</h1>
+        <p class="muted">Each card lists a <strong>Topic</strong>, <strong>Source</strong>, a <strong>Presentation</strong> link, and an <strong>Interactive component</strong> button that opens the deck and attempts to jump to the last slide.</p>
+      </header>
+
+      <div class="week-grid">
+        <!-- Week 1 -->
+        <article class="card week-card">
+          <h3 class="subhead">Week 1</h3>
+          <p class="field"><strong>Topic:</strong> AI hasn’t killed radiology, but it is changing it</p>
+          <p class="field"><strong>Source:</strong> <a class="text-link" target="_blank" rel="noopener" href="https://www.washingtonpost.com/health/2025/04/05/ai-machine-learning-radiology-software/">Washington Post</a></p>
+          <div class="btn-row">
+            <a class="btn btn--accent" href="https://docs.google.com/presentation/d/19c7gyuca0-5fl-Jba1ElXjaddGyKrZsq/edit?usp=drive_link&ouid=109820446397035674498&rtpof=true&sd=true" target="_blank" rel="noopener">Presentation</a>
+            <a class="btn btn--accent interactive" data-href="https://docs.google.com/presentation/d/19c7gyuca0-5fl-Jba1ElXjaddGyKrZsq/edit?usp=drive_link&ouid=109820446397035674498&rtpof=true&sd=true" href="#">Interactive component</a>
+          </div>
+        </article>
+
+        <!-- Week 2 -->
+        <article class="card week-card">
+          <h3 class="subhead">Week 2</h3>
+          <p class="field"><strong>Topic:</strong> The Case for AGI by 2030</p>
+          <p class="field"><strong>Source:</strong> <a class="text-link" target="_blank" rel="noopener" href="https://80000hours.org/agi/guide/when-will-agi-arrive/">80,000 Hours</a></p>
+          <div class="btn-row">
+            <a class="btn btn--accent" href="https://docs.google.com/presentation/d/1FLkLoBJulGinJnTDzWBaSuBZsVSdMSD6/edit?usp=drive_link&ouid=109820446397035674498&rtpof=true&sd=true" target="_blank" rel="noopener">Presentation</a>
+            <a class="btn btn--accent interactive" data-href="https://docs.google.com/presentation/d/1FLkLoBJulGinJnTDzWBaSuBZsVSdMSD6/edit?usp=drive_link&ouid=109820446397035674498&rtpof=true&sd=true" href="#">Interactive component</a>
+          </div>
+        </article>
+
+        <!-- Week 3 -->
+        <article class="card week-card">
+          <h3 class="subhead">Week 3</h3>
+          <p class="field"><strong>Topic:</strong> America’s Superintelligence Project</p>
+          <p class="field"><strong>Source:</strong> <a class="text-link" target="_blank" rel="noopener" href="https://superintelligence.gladstone.ai">superintelligence.gladstone.ai</a></p>
+          <div class="btn-row">
+            <a class="btn btn--accent" href="https://docs.google.com/presentation/d/1iLRd1DBV6ScwsEliWnjTPtSpkEx-O79c/edit?usp=drive_link&ouid=109820446397035674498&rtpof=true&sd=true" target="_blank" rel="noopener">Presentation</a>
+            <a class="btn btn--accent interactive" data-href="https://docs.google.com/presentation/d/1iLRd1DBV6ScwsEliWnjTPtSpkEx-O79c/edit?usp=drive_link&ouid=109820446397035674498&rtpof=true&sd=true" href="#">Interactive component</a>
+          </div>
+        </article>
+
+        <!-- Week 4 -->
+        <article class="card week-card">
+          <h3 class="subhead">Week 4</h3>
+          <p class="field"><strong>Topic:</strong> 97% Time Savings: How AI Is Helping Builders Skip the Admin and Strengthen Client Trust</p>
+          <p class="field"><strong>Source:</strong> <a class="text-link" target="_blank" rel="noopener" href="https://buildertrend.com/press-releases/buildertrend-launches-ai-tool-for-97-faster-client-updates">Buildertrend</a></p>
+          <div class="btn-row">
+            <a class="btn btn--accent" href="https://docs.google.com/presentation/d/1U0a0FSECyWc1isZBzzd628G6MliXU2mW/edit?usp=drive_link&ouid=109820446397035674498&rtpof=true&sd=true" target="_blank" rel="noopener">Presentation</a>
+            <a class="btn btn--accent interactive" data-href="https://docs.google.com/presentation/d/1U0a0FSECyWc1isZBzzd628G6MliXU2mW/edit?usp=drive_link&ouid=109820446397035674498&rtpof=true&sd=true" href="#">Interactive component</a>
+          </div>
+        </article>
+
+        <!-- Week 5 -->
+        <article class="card week-card">
+          <h3 class="subhead">Week 5</h3>
+          <p class="field"><strong>Topic:</strong> Generative Architecture: How AI and Computational Design Shape Tomorrow’s Skylines</p>
+          <p class="field"><strong>Source:</strong> <a class="text-link" target="_blank" rel="noopener" href="https://www.novatr.com/blog/generative-architecture-how-ai-and-computational-design-shape-tomorrows-skylines?utm_source=chatgpt.com">Novatr</a></p>
+          <div class="btn-row">
+            <a class="btn btn--accent" href="https://docs.google.com/presentation/d/1aCa8fLgHmBFLqCtIGF_GoI3HI-HrA_Wm/edit?usp=drive_link&ouid=109820446397035674498&rtpof=true&sd=true" target="_blank" rel="noopener">Presentation</a>
+            <a class="btn btn--accent interactive" data-href="https://docs.google.com/presentation/d/1aCa8fLgHmBFLqCtIGF_GoI3HI-HrA_Wm/edit?usp=drive_link&ouid=109820446397035674498&rtpof=true&sd=true" href="#">Interactive component</a>
+          </div>
+        </article>
+
+        <!-- Week 6 -->
+        <article class="card week-card">
+          <h3 class="subhead">Week 6</h3>
+          <p class="field"><strong>Topic:</strong> AI in Construction: The Role of AI in Pre-Construction Planning with Merlin AI Software</p>
+          <p class="field"><strong>Source:</strong> <a class="text-link" target="_blank" rel="noopener" href="https://www.merlinai.co/blogs/the-role-of-ai-in-pre-construction-planning-with-merlin-ai-software">Merlin AI</a></p>
+          <div class="btn-row">
+            <a class="btn btn--accent" href="https://docs.google.com/presentation/d/1s6UGMBbtyq4OQX-nq1u9B-8Cvz4TWyta/edit?usp=drive_link&ouid=109820446397035674498&rtpof=true&sd=true" target="_blank" rel="noopener">Presentation</a>
+            <a class="btn btn--accent interactive" data-href="https://docs.google.com/presentation/d/1s6UGMBbtyq4OQX-nq1u9B-8Cvz4TWyta/edit?usp=drive_link&ouid=109820446397035674498&rtpof=true&sd=true" href="#">Interactive component</a>
+          </div>
+        </article>
+
+        <!-- Week 7 -->
+        <article class="card week-card">
+          <h3 class="subhead">Week 7</h3>
+          <p class="field"><strong>Topic:</strong> Building Certainty: How to Use AI in Construction Estimating</p>
+          <p class="field"><strong>Source:</strong> <a class="text-link" target="_blank" rel="noopener" href="https://www.sensera.com/infocenter">Sensera Systems</a></p>
+          <div class="btn-row">
+            <a class="btn btn--accent" href="https://docs.google.com/presentation/d/1W0Ib37g4ljgWGAIRRL1f-zgQZ4L9Yfyq/edit?usp=drive_link&ouid=109820446397035674498&rtpof=true&sd=true" target="_blank" rel="noopener">Presentation</a>
+            <a class="btn btn--accent interactive" data-href="https://docs.google.com/presentation/d/1W0Ib37g4ljgWGAIRRL1f-zgQZ4L9Yfyq/edit?usp=drive_link&ouid=109820446397035674498&rtpof=true&sd=true" href="#">Interactive component</a>
+          </div>
+        </article>
+
+        <!-- Week 8 -->
+        <article class="card week-card">
+          <h3 class="subhead">Week 8</h3>
+          <p class="field"><strong>Topic:</strong> “We know what to do”: Ilya Sutskever takes helm as CEO, rules out sale of Safe Superintelligence</p>
+          <p class="field"><strong>Source:</strong> <a class="text-link" target="_blank" rel="noopener" href="https://www.calcalistech.com/ctechnews/article/aqneiunfk">Calcalist Tech</a></p>
+          <div class="btn-row">
+            <a class="btn btn--accent" href="https://docs.google.com/presentation/d/17hNE4WR4WhztShXKDCsvuBrp5aMORq9b/edit?usp=drive_link&ouid=109820446397035674498&rtpof=true&sd=true" target="_blank" rel="noopener">Presentation</a>
+            <a class="btn btn--accent interactive" data-href="https://docs.google.com/presentation/d/17hNE4WR4WhztShXKDCsvuBrp5aMORq9b/edit?usp=drive_link&ouid=109820446397035674498&rtpof=true&sd=true" href="#">Interactive component</a>
+          </div>
+        </article>
+
+        <!-- Week 9 -->
+        <article class="card week-card">
+          <h3 class="subhead">Week 9</h3>
+          <p class="field"><strong>Topic:</strong> The Fearless Future: 2025 Global AI Jobs Barometer</p>
+          <p class="field"><strong>Source:</strong> <a class="text-link" target="_blank" rel="noopener" href="https://www.pwc.com/aijobsbarometer">PwC</a></p>
+          <div class="btn-row">
+            <a class="btn btn--accent" href="https://docs.google.com/presentation/d/12O-biBiwvXrLBh_ZeLlXG4Gfmwu3OpWi/edit?usp=drive_link&ouid=109820446397035674498&rtpof=true&sd=true" target="_blank" rel="noopener">Presentation</a>
+            <a class="btn btn--accent interactive" data-href="https://docs.google.com/presentation/d/12O-biBiwvXrLBh_ZeLlXG4Gfmwu3OpWi/edit?usp=drive_link&ouid=109820446397035674498&rtpof=true&sd=true" href="#">Interactive component</a>
+          </div>
+        </article>
+
+        <!-- Week 10 -->
+        <article class="card week-card">
+          <h3 class="subhead">Week 10</h3>
+          <p class="field"><strong>Topic:</strong> Contractors Share the Top 10 Primary Benefits of AI in Construction</p>
+          <p class="field"><strong>Source:</strong> <a class="text-link" target="_blank" rel="noopener" href="https://www.bdcnetwork.com/home/news/55327953/contractors-share-the-top-10-primary-benefits-of-ai-in-construction?utm">BD+C</a></p>
+          <div class="btn-row">
+            <a class="btn btn--accent" href="https://docs.google.com/presentation/d/1rQycAKJsVc2luP0nUNsaHIntBFp07ORD/edit?usp=drive_link&ouid=109820446397035674498&rtpof=true&sd=true" target="_blank" rel="noopener">Presentation</a>
+            <a class="btn btn--accent interactive" data-href="https://docs.google.com/presentation/d/1rQycAKJsVc2luP0nUNsaHIntBFp07ORD/edit?usp=drive_link&ouid=109820446397035674498&rtpof=true&sd=true" href="#">Interactive component</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="section site-footer">
+    <div class="container tiny">
+      <p>© 2025 Rajashree Devarajegowda ·
+        <a class="text-link strong" href="mailto:rajashree.devarajegowda@gmail.com">rajashree.devarajegowda@gmail.com</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Helper: open Slides in present mode and hint last slide -->
+  <script>
+    function toPresentLast(url){
+      try{
+        const u = new URL(url);
+        u.pathname = u.pathname.replace('/edit', '/present');
+        if(!u.hash || u.hash === '#') u.hash = '#slide=id.p'; // hint "last" slide
+        return u.toString();
+      }catch(e){
+        return url + (url.includes('#') ? '' : '#') + 'slide=id.p';
+      }
+    }
+    document.querySelectorAll('.btn.interactive').forEach(btn=>{
+      btn.addEventListener('click', e=>{
+        e.preventDefault();
+        const href = btn.getAttribute('data-href');
+        window.open(toPresentLast(href), '_blank', 'noopener');
+      });
+    });
+  </script>
+</body>
+</html>

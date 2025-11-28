@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Connect — Rajashree Devarajegowda</title>
+
+  <!-- Base site CSS -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Fonts: Playfair (H), Inter (subheads/UI), Lato (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700&family=Lato:wght@400;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+
+  <!-- Small fix so the Connect nav button isn't a black blob -->
+  <style>
+    /* Use your palette variables if present; fall back to hex */
+    :root{
+      --accent: var(--accent, #F08080);
+      --c3: var(--c3, #F8AD9D);
+      --ink: var(--ink, #2b1f22);
+    }
+    .nav a.nav-cta{
+      display:inline-block;
+      padding:.55rem 1rem;
+      border-radius:999px;
+      background: var(--c3);           /* light pink pill */
+      color: var(--ink);
+      border: 1px solid rgba(0,0,0,.08);
+      text-decoration: none;
+    }
+    .nav a.nav-cta:hover, .nav a.nav-cta:focus{
+      background: var(--accent);       /* accent pink on hover */
+      color:#fff;
+    }
+    .nav a.nav-cta.active{
+      background: var(--accent);       /* filled when on this page */
+      color:#fff;
+    }
+
+    /* Page-specific niceties */
+    .lead{ font-family: "Lato", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; font-size:1.05rem; }
+    .form-card{ padding:1.2rem; }
+    .grid-form{
+      display:grid; gap:.8rem;
+      grid-template-columns: repeat(2, minmax(0,1fr));
+    }
+    .grid-form label{ display:flex; flex-direction:column; gap:.35rem; font-weight:600; font-family:"Inter", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+    .grid-form label.full{ grid-column:1 / -1; }
+    .grid-form input, .grid-form textarea{
+      font: inherit; padding:.7rem .8rem; border-radius:.75rem;
+      border:1px solid rgba(0,0,0,.12); background:#fff;
+    }
+    .grid-form .btn{ justify-self:start; }
+    @media (max-width:720px){
+      .grid-form{ grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">RD</span><span class="logo-type">Rajashree</span>
+      </a>
+
+      <input id="nav-toggle" class="nav-toggle" type="checkbox" />
+      <label for="nav-toggle" class="hamburger"><span></span><span></span><span></span></label>
+
+      <nav class="nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="profile.html">Profile</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="ai-construction.html">AI in Construction</a></li>
+          <!-- Mark Connect active only on this page -->
+          <li><a class="nav-cta active" href="connect.html">Connect</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main class="section">
+    <div class="container">
+      <header class="section-head">
+        <h1 class="display">Let’s talk</h1>
+        <p class="lead"><strong>Like what you see? Let’s connect. I’d love to hear about your ideas, projects, or opportunities where my skills can make an impact.</strong></p>
+        
+      </header>
+
+      <div class="card form-card">
+        <!-- Replace action with your real endpoint (Formspree, Netlify, etc.) -->
+        <form class="grid-form" action="#" method="POST" onsubmit="alert('Form submitted (demo)'); return false;" aria-labelledby="contact-form-title">
+          <h2 id="contact-form-title" class="sr-only">Contact form</h2>
+
+          <label> Your name
+            <input type="text" name="name" autocomplete="name" required />
+          </label>
+
+          <label> Email
+            <input type="email" name="email" autocomplete="email" required />
+          </label>
+
+          <label> Company / Org
+            <input type="text" name="company" autocomplete="organization" />
+          </label>
+
+          <label> Timeline
+            <input type="text" name="timeline" placeholder="e.g., 2–3 weeks" />
+          </label>
+
+          <label class="full"> Project details
+            <textarea name="message" rows="6" placeholder="Tell me about your project…" required></textarea>
+          </label>
+
+          <button class="btn" type="submit">Send message</button>
+        </form>
+
+        <p class="muted small" style="margin-top:.75rem;">
+          Prefer email? <a class="text-link" href="mailto: rdevara5@asu.edu">rdevara5@asu.edu</a>
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="section site-footer">
+    <div class="container tiny">
+      <p>© 2025 Rajashree Devarajegowda ·
+        <a class="text-link strong" href="mailto:rajashree.devarajegowda@gmail.com">rajashree.devarajegowda@gmail.com</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

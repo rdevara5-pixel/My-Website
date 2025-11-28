@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Projects — Rajashree Devarajegowda</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700&family=Lato:wght@400;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    details.project { margin-bottom:.9rem; border-radius:var(--radius); overflow:hidden; }
+    details.project > summary{
+      list-style:none; cursor:pointer; padding:.95rem 1rem;
+      font-family:var(--font-ui); font-weight:700;
+      background:var(--paper); border:var(--border);
+    }
+    details.project[open] > summary{ background:color-mix(in hsl, var(--c4), white 35%); }
+    details.project .content{ padding:1rem; border:var(--border); border-top:none; background:var(--paper); }
+    summary::-webkit-details-marker{ display:none; }
+    .content .btn-row{ margin-top:.6rem; }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><span class="logo-mark">RD</span><span class="logo-type">Rajashree</span></a>
+      <input id="nav-toggle" class="nav-toggle" type="checkbox" />
+      <label for="nav-toggle" class="hamburger"><span></span><span></span><span></span></label>
+      <nav class="nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="profile.html">Profile</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a class="active" href="ai-construction.html">AI in Construction</a></li>
+          <li><a class="nav-cta" href="connect.html">Connect</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <header class="section-head">
+        <nav class="crumbs">
+          <a class="btn--back" href="ai-construction.html"
+             onclick="if(history.length>1){history.back();return false;}">← Back</a>
+        </nav>
+        <h1 class="display">AI in Construction — Projects</h1>
+        <p class="muted">Coursework projects with briefs, resources, and artifacts.</p>
+      </header>
+
+      <!-- Evaluating LLMs -->
+      <details class="project" open>
+        <summary>Evaluating LLMs Using Construction Scenario Prompt</summary>
+        <div class="content">
+          <p><strong>Brief:</strong> This project explores how different prompt styles and levels of contextual information affect the quality, relevance, and accuracy of AI-generated responses across various LLMs (GPT, Gemini, Grok, Claude). The focus is on prompt engineering and context design in construction-related scenarios to improve communication and productivity and to check how different LLMs respond to the same prompt.</p>
+          <div class="btn-row">
+            <a class="btn btn--accent" target="_blank" rel="noopener"
+               href="https://docs.google.com/document/d/1cKHdDKKxA8xyGUj9ZhNo-sTeGsnsJ1_k/edit?usp=drive_link&ouid=109820446397035674498&rtpof=true&sd=true">Open Google Doc</a>
+          </div>
+        </div>
+      </details>
+
+      <!-- Creation of GPT -->
+      <details class="project">
+        <summary>Creation of GPT</summary>
+        <div class="content">
+          <p><strong>Description:</strong> This focuses on how generative AI can be used in the construction industry. Students will find real-world problems in the field and create a custom GPT with ChatGPT to tackle or improve specific tasks.</p>
+          <div class="btn-row">
+            <a class="btn btn--accent" target="_blank" rel="noopener"
+               href="https://drive.google.com/file/d/1apOrPp0TsCwO-5G7waP1bqHXsVCfAc2Q/view?usp=drive_link">View PDF</a>
+          </div>
+        </div>
+      </details>
+
+      <!-- AI tools in construction -->
+      <details class="project">
+        <summary>AI Tools in Construction</summary>
+        <div class="content">
+          <p>Curated, AI-synthesized list of tools for design coordination, scheduling, safety, reporting, and cost control. Organized by workflow with quick pros/cons and links.</p>
+          <div class="btn-row">
+            <a class="btn btn--accent" target="_blank" rel="noopener"
+               href="https://docs.google.com/presentation/d/1XsCAYWpTYlHX8nFMYPYF_CZ-MB4Y0acg/edit?usp=drive_link&ouid=109820446397035674498&rtpof=true&sd=true">Open Deck</a>
+          </div>
+        </div>
+      </details>
+
+      <!-- Book review -->
+      <details class="project">
+        <summary>Book Review</summary>
+        <div class="content">
+          <p>Critical review of an AI/Construction-related title. Includes summary, key insights, and actionable applications to site/process improvements.</p>
+        </div>
+      </details>
+
+      <!-- Final project -->
+      <details class="project">
+        <summary>Final Project</summary>
+        <div class="content">
+          <p>Capstone demonstrating measurable impact—prototype, workflow, or decision-support tool with documented outcomes and next steps.</p>
+        </div>
+      </details>
+    </div>
+  </main>
+
+  <footer class="section site-footer">
+    <div class="container tiny">
+      <p>© 2025 Rajashree Devarajegowda ·
+        <a class="text-link strong" href="mailto:rajashree.devarajegowda@gmail.com">rajashree.devarajegowda@gmail.com</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

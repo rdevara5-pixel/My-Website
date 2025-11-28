@@ -1,0 +1,330 @@
+/* =========================
+   Rajashree Brand System — PINK THEME
+   Palette + Type (Playfair / Inter / Lato)
+   ========================= */
+:root{
+  /* Pink palette */
+  --c1:#FF5C8A;  /* primary pink (buttons/CTAs) */
+  --c2:#FF82A9;  /* hover/secondary */
+  --c3:#FFB3C6;  /* soft accent (pills/highlights) */
+  --c4:#FFD1DC;  /* blush strip/cards/ticker */
+  --c5:#FFF0F5;  /* page background (LavenderBlush) */
+
+  /* Neutrals tuned for pink contrast */
+  --ink:#2A1A1F;     /* main text */
+  --muted:#5B3C45;   /* secondary text */
+  --paper:#FFFEFD;   /* card surface */
+
+  /* Derived tokens */
+  --bg: var(--c5);
+  --accent: var(--c1);
+  --accent-2: var(--c2);
+  --accent-3: var(--c3);
+  --border: 1px solid rgba(42,26,31,.12);
+  --radius: 14px;
+  --shadow: 0 14px 34px rgba(42,26,31,.08);
+  --maxw: 1160px;
+
+  /* Typography */
+  --font-display:"Playfair Display", serif;  /* main headings */
+  --font-ui:"Inter", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; /* subheads, UI */
+  --font-body:"Lato", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; /* body */
+}
+
+/* ========== Base ========== */
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:var(--font-body); color:var(--ink); background:var(--bg); line-height:1.65; -webkit-font-smoothing:antialiased}
+img{max-width:100%; display:block}
+.container{max-width:var(--maxw); margin:0 auto; padding:0 1rem}
+.section{padding:clamp(2rem,5vw,4rem) 0}
+p{margin:0 0 1rem 0}
+.muted{color:var(--muted)}
+.small{font-size:.9rem}
+.strong{font-weight:700}
+
+/* Headings */
+.display{font-family:var(--font-display); font-weight:800; letter-spacing:-.01em; line-height:1.05; font-size:clamp(2rem,3.4vw,3.6rem); margin:.1rem 0 .6rem}
+.subhead{font-family:var(--font-ui); font-weight:600; letter-spacing:.01em; line-height:1.2; font-size:clamp(1.25rem,2vw,1.6rem); margin:.2rem 0 .4rem}
+.subhead.xl{font-size:clamp(1.5rem,2.4vw,2rem)}
+.subhead.sm{font-size:1.05rem}
+
+/* Reusables */
+.card{background:var(--paper); border:var(--border); border-radius:var(--radius); box-shadow:var(--shadow)}
+.pill{display:inline-block; background:var(--accent-3); color:var(--ink); padding:.35rem .65rem; border-radius:999px; font-family:var(--font-ui); font-weight:700; border:1px solid color-mix(in hsl, var(--accent-3), black 8%)}
+.btn-row{display:flex; gap:.75rem; flex-wrap:wrap; margin-top:1rem}
+.btn{display:inline-block; background:var(--accent); color:#fff; padding:.75rem 1rem; border-radius:999px; text-decoration:none; font-family:var(--font-ui); font-weight:700; border:2px solid transparent; box-shadow:0 6px 18px color-mix(in hsl, var(--accent), black 18%)}
+.btn:hover{background:var(--accent-2); box-shadow:0 8px 22px color-mix(in hsl, var(--accent-2), black 18%)}
+.btn-outline{background:transparent; color:var(--ink); border:2px solid var(--ink)}
+.btn-outline:hover{background:var(--ink); color:var(--paper)}
+.text-link{color:var(--ink); text-decoration:none; border-bottom:1px solid var(--ink)}
+.text-link:hover{opacity:.85}
+.lead{font-size:clamp(1.06rem,1.2rem + .2vw,1.25rem); color:var(--muted)}
+
+/* Accent underline behind italic word */
+.script-accent{font-style:italic; position:relative}
+.script-accent::after{
+  content:""; position:absolute; left:-.2em; right:-.2em; bottom:.12em; height:.55em;
+  background: radial-gradient(120px 36px at 50% 65%,
+    color-mix(in hsl, var(--c3), white 12%), transparent 65%);
+  z-index:-1;
+}
+
+/* Header */
+.site-header{
+  position:sticky; top:0; z-index:40;
+  background: color-mix(in hsl, var(--c5), white 20%);
+  border-bottom: var(--border);
+  backdrop-filter: blur(6px);
+}
+.header-inner{display:grid; grid-template-columns:auto 1fr auto; align-items:center; gap:1rem; min-height:64px}
+.logo{display:inline-flex; align-items:center; gap:.6rem; text-decoration:none; color:var(--ink)}
+.logo-mark{display:grid; place-items:center; width:36px; height:36px; border-radius:50%; background:var(--accent); color:#fff; font-family:var(--font-ui); font-weight:800}
+.logo-type{font-family:var(--font-display); font-weight:700; letter-spacing:.01em}
+.nav ul{list-style:none; margin:0; padding:0; display:flex; gap:1.1rem; align-items:center}
+.nav a{color:var(--ink); text-decoration:none; font-family:var(--font-ui); font-weight:600}
+.nav a:hover{text-decoration:underline; text-underline-offset:3px}
+.nav .active{text-decoration:underline; text-underline-offset:3px}
+.nav-cta{background:var(--ink); color:#fff; padding:.5rem .85rem; border-radius:999px}
+.nav-cta.active{background:#000}
+
+/* Mobile nav (checkbox) */
+.nav-toggle{display:none}
+.hamburger{display:none; width:40px; height:40px; cursor:pointer}
+.hamburger span{display:block; height:2px; background:var(--ink); margin:8px 0}
+
+/* Layout blocks */
+.hero-grid{display:grid; grid-template-columns:1.1fr 1fr; gap:1.25rem}
+.hero-media{position:relative}
+.hero-media img{aspect-ratio:4/5; object-fit:cover; border-radius:var(--radius)}
+/* Soft pink overlay for hero image */
+.hero-media::after{
+  content:""; position:absolute; inset:0;
+  background: linear-gradient(0deg, color-mix(in hsl, var(--c4), transparent 60%), transparent 70%);
+  border-radius: var(--radius); pointer-events:none;
+}
+.hero-copy{padding:clamp(1rem,3vw,1.6rem)}
+
+.ticker{border-block:var(--border); background: var(--c4)}
+.ticker-inner{display:flex; gap:4rem; overflow:hidden; white-space:nowrap; font-family:var(--font-ui); font-weight:700; padding:.6rem 0}
+.ticker-inner span{animation:ticker 28s linear infinite; padding-left:100%}
+@keyframes ticker{from{transform:translateX(0)} to{transform:translateX(-100%)}}
+
+.split-grid{display:grid; grid-template-columns:1.1fr 1fr; gap:1.25rem}
+.value-copy{padding:clamp(1rem,3vw,1.6rem)}
+.value-media img{aspect-ratio:4/5; object-fit:cover; border-radius:var(--radius)}
+
+.services-grid{display:grid; gap:1rem}
+.service-row{display:grid; grid-template-columns:1fr auto; align-items:center; padding:1.1rem 1.25rem; position:relative; overflow:hidden}
+.service-row::before{content:""; position:absolute; inset:0 0 0 auto; width:6px; background:transparent; transition:background .2s}
+.service-row:hover::before{background:var(--c2)}
+.service-copy h3{margin:0 0 .25rem}
+.service-copy p{margin:0; color:var(--muted)}
+.row-cta{font-family:var(--font-ui); font-weight:700; text-decoration:none; color:var(--ink)}
+.row-cta:hover{text-decoration:underline; text-underline-offset:3px}
+
+.section-head{margin-bottom:1rem}
+.project-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:1rem}
+.project-card img{width:100%; aspect-ratio:4/3; object-fit:cover; border-top-left-radius:var(--radius); border-top-right-radius:var(--radius)}
+.project-meta{padding:1rem}
+.tags{display:flex; gap:.4rem; flex-wrap:wrap; list-style:none; padding:0; margin:.5rem 0 0}
+.tags li{font-size:.8rem; padding:.22rem .5rem; border-radius:999px; background:color-mix(in hsl, var(--c5), white 10%); color:var(--ink); border:1px dashed color-mix(in hsl, var(--c3), black 12%)}
+
+.cta-inner{text-align:center; padding:clamp(1.25rem,4vw,2rem); background:linear-gradient(180deg, var(--paper), color-mix(in hsl, var(--c4), white 30%))}
+
+.site-footer{border-top:var(--border)}
+.footer-grid{display:grid; grid-template-columns:2fr 1fr 1fr; gap:1.25rem}
+.footer-grid ul{list-style:none; margin:0; padding:0; display:grid; gap:.35rem}
+.tiny{text-align:center; color:var(--muted)}
+
+/* Forms */
+.form-card{padding:1rem}
+.grid-form{display:grid; grid-template-columns:1fr 1fr; gap:1rem}
+.grid-form .full{grid-column:1/-1}
+.grid-form input, .grid-form textarea{width:100%; border:1px solid rgba(42,26,31,.15); border-radius:10px; padding:.7rem; background:#fff; font-family:var(--font-body)}
+.grid-form button{justify-self:start}
+
+/* Utilities */
+.note{margin-top:1rem; padding:1rem}
+
+/* Responsive */
+@media (max-width:980px){
+  .hero-grid, .split-grid{grid-template-columns:1fr}
+  .project-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hamburger{display:grid; place-items:center}
+  .nav{position:fixed; inset:64px 0 auto 0; background:var(--paper); border-bottom:var(--border); transform:translateY(-120%); transition:.25s}
+  .nav ul{flex-direction:column; align-items:flex-start; padding:1rem; gap:.9rem}
+  .nav-toggle:checked + .hamburger + .nav{transform:translateY(0)}
+}
+@media (max-width:620px){
+  .project-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .grid-form{grid-template-columns:1fr}
+}
+/* ===== Profile (bio) layout with wrapped text ===== */
+.bio{ padding: clamp(1rem, 3vw, 1.25rem); }
+.bio-figure{
+  float: left;                          /* text wraps around on larger screens */
+  width: min(280px, 40%);
+  margin: 0 1rem 0.75rem 0;
+}
+.bio-figure img{
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  display: block;
+  object-fit: cover;
+}
+.bio-copy{ /* ensure good line length around the float */
+  overflow: hidden;                     /* creates a new block formatting context for tidy wrap */
+}
+
+/* Elsewhere links styled to theme */
+.elsewhere{ margin-top: 1rem; }
+.elsewhere-list{ list-style: none; margin: .5rem 0 0; padding: 0; display: grid; gap: .5rem; }
+.elsewhere-link{
+  display: inline-flex; align-items: center; gap: .5rem;
+  text-decoration: none;
+  color: var(--ink);
+  font-family: var(--font-ui); font-weight: 600;
+  padding: .45rem .65rem;
+  border-radius: 999px;
+  background: color-mix(in hsl, var(--c5), white 10%);
+  border: 1px solid color-mix(in hsl, var(--c3), black 10%);
+}
+.elsewhere-link:hover{
+  background: var(--c4);
+}
+.elsewhere-link .icon{
+  display: inline-grid; place-items: center;
+  width: 28px; height: 28px; border-radius: 50%;
+  background: var(--accent); color: #fff;
+  box-shadow: 0 4px 10px color-mix(in hsl, var(--accent), black 18%);
+}
+
+/* Mobile: stack image above text, remove float */
+@media (max-width: 780px){
+  .bio-figure{
+    float: none;
+    width: 100%;
+    margin: 0 0 1rem 0;
+  }
+}
+/* ========== Nav CTA (Connect) — sitewide fix ========== */
+/* Uses your palette vars if they exist; falls back to hex */
+:root{
+  --accent: var(--accent, #F08080);   /* primary pink */
+  --c3: var(--c3, #F8AD9D);           /* light pink pill */
+  --ink: var(--ink, #2b1f22);         /* dark text */
+}
+
+/* Default (all pages) */
+.nav a.nav-cta{
+  display:inline-block;
+  padding:.55rem 1rem;
+  border-radius:999px;
+  background: var(--c3);
+  color: var(--ink);
+  border: 1px solid rgba(0,0,0,.08);
+  text-decoration: none;
+  line-height: 1;                      /* keeps pill compact */
+}
+
+/* Hover/focus */
+.nav a.nav-cta:hover,
+.nav a.nav-cta:focus{
+  background: var(--accent);
+  color: #fff;
+}
+
+/* Active state (on connect.html only) */
+.nav a.nav-cta.active{
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+}
+
+/* Keep underline behavior for other active nav items */
+.nav a.active:not(.nav-cta){
+  text-decoration: underline;
+}
+/* RD badge — dark pink only (no other changes) */
+.site-header .logo-mark{
+  background: #D64D73 !important;   /* dark pink */
+  color: #fff !important;            /* keep letters bright */
+  border-color: rgba(0,0,0,.18) !important;
+  box-shadow: 0 6px 16px rgba(214,77,115,.35) !important; /* soft glow */
+  opacity: 1 !important;
+  filter: none !important;
+}
+/* --- Ensure See More buttons are dark and visible --- */
+.btn{
+  display:inline-flex; align-items:center; justify-content:center;
+  gap:.4rem; padding:.7rem 1rem; border-radius:.8rem;
+  font-weight:700; text-decoration:none; border:1px solid transparent;
+  transition:transform .05s ease, background .2s ease, color .2s ease;
+}
+
+.btn--dark{
+  background: var(--ink);      /* your dark text color */
+  color:#fff;
+  border-color: rgba(0,0,0,.12);
+}
+.btn--dark:hover,
+.btn--dark:focus{ filter:brightness(1.05); transform: translateY(-1px); }
+
+.btn-row{ margin-top:.75rem; }
+
+/* Optional: make cards’ inner text never white */
+.card p, .card a{ color: var(--ink); }
+/* Back button */
+.btn--back{
+  display:inline-flex; align-items:center; gap:.4rem;
+  padding:.55rem .9rem; border-radius:999px;
+  background: transparent; color: var(--ink);
+  border: 1px solid rgba(0,0,0,.15);
+  text-decoration:none; font-weight:700;
+}
+.btn--back:hover, .btn--back:focus{
+  background: var(--c5, #FFDAB9);
+  transform: translateY(-1px);
+}
+.crumbs{ margin-bottom: .75rem; }
+/* ---------- Bright accent buttons ---------- */
+.btn{
+  display:inline-flex; align-items:center; justify-content:center;
+  gap:.4rem; padding:.7rem 1rem; border-radius:.9rem;
+  font-weight:700; text-decoration:none; border:1px solid transparent;
+  transition: transform .06s ease, filter .15s ease, background .15s ease, color .15s ease;
+}
+
+/* solid bright pink */
+.btn--accent{
+  /* uses your brand pinks */
+  --a1:#F08080; --a2:#F4978E;
+  background: linear-gradient(180deg, var(--a2) 0%, var(--a1) 100%);
+  color:#fff;
+  border-color: color-mix(in hsl, var(--a1), black 18%);
+  box-shadow: 0 6px 16px color-mix(in hsl, var(--a1), black 25%);
+}
+.btn--accent:hover,
+.btn--accent:focus{
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+/* accent outline (if you want outlined style anywhere) */
+.btn--accent-outline{
+  background: transparent;
+  color: var(--a1, #F08080);
+  border-color: currentColor;
+}
+.btn--accent-outline:hover,
+.btn--accent-outline:focus{
+  background: color-mix(in hsl, var(--a1, #F08080), white 85%);
+}
+
+/* spacing below headings in cards */
+.btn-row{ margin-top:.8rem; }
+
